@@ -1,0 +1,11 @@
+walkie-talkie-app/
+├── backend/                 # Signaling server
+│   ├── package.json
+│   ├── server.js           # Main server file
+│   └── (other config files)
+├── frontend/               # Web client
+│   ├── index.html
+│   ├── style.css
+│   ├── app.js             # Main frontend logic
+│   └── (other assets)
+└── README.md
